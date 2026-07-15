@@ -22,7 +22,7 @@ def run_command(command, cwd, description):
 
 def main():
     print("==================================================================")
-    print("💎 Antigravity Full-Stack ML Project Setup & Orchestration")
+    print("💎Full-Stack ML Project Setup & Orchestration")
     print("==================================================================")
 
     # 1. Verify/Create virtual environment for backend
