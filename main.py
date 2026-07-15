@@ -74,7 +74,7 @@ def main():
 
     # Print the beautiful dashboard console
     print("\n" + "="*66)
-    print("🚀 ANTIGRAVITY FULL-STACK ML PLATFORM ACTIVE")
+    print("🚀FULL-STACK ML PLATFORM ACTIVE")
     print("="*66)
     print(f"💻 Frontend Dashboard:   http://localhost:5173")
     print(f"⚡ FastAPI Server:      http://localhost:8000")

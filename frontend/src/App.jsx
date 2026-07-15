@@ -27,23 +27,23 @@ function App() {
           <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: 'linear-gradient(135deg, var(--color-primary), var(--color-secondary))', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', color: 'white', fontSize: '1.1rem' }}>
             &alpha;
           </div>
-          <span className="sidebar-logo">Antigravity ML</span>
+          <span className="sidebar-logo">Breast Cancer Prediction</span>
         </div>
-        
+
         <nav className="sidebar-nav">
-          <div 
+          <div
             className={`nav-item ${activeTab === 'home' ? 'active' : ''}`}
             onClick={() => setActiveTab('home')}
           >
             <span style={{ fontSize: '1.2rem' }}>🏠</span> Dashboard
           </div>
-          <div 
+          <div
             className={`nav-item ${activeTab === 'predict' ? 'active' : ''}`}
             onClick={() => setActiveTab('predict')}
           >
             <span style={{ fontSize: '1.2rem' }}>⚡</span> Diagnostic Form
           </div>
-          <div 
+          <div
             className={`nav-item ${activeTab === 'evaluation' ? 'active' : ''}`}
             onClick={() => setActiveTab('evaluation')}
           >
